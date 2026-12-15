@@ -21,6 +21,7 @@ plugins/*/plugin.py
 .opencode
 .claude
 .codemie
+opencode.jsonc
 
 
 
