@@ -67,6 +67,8 @@ jobs:
   integration-tests:
     needs: unit-tests
     runs-on: ubuntu-latest
+    env:
+      PODMAN_COMPOSE_PROVIDER: podman-compose
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v5
