@@ -6,6 +6,9 @@ import httpx
 
 logger = logging.getLogger(__name__)
 
+# Function create/update installs frontmatter requirements (e.g. PyMuPDF) inside the request.
+FUNCTION_WRITE_TIMEOUT = 300.0
+
 
 class OwuiClient:
     def __init__(self, base_url: str):
@@ -129,6 +132,7 @@ class OwuiClient:
     async def create_function(
         self, function_id: str, name: str, content: str, description: str = ""
     ) -> dict[str, Any]:
+        # Open WebUI pip-installs frontmatter `requirements:` synchronously in this request.
         resp = await self._request(
             "POST",
             "/api/v1/functions/create",
@@ -138,6 +142,7 @@ class OwuiClient:
                 "content": content,
                 "meta": {"description": description},
             },
+            timeout=FUNCTION_WRITE_TIMEOUT,
         )
         if resp.status_code == 200:
             return resp.json()
@@ -197,6 +202,7 @@ class OwuiClient:
                 "content": content,
                 "meta": {"description": description},
             },
+            timeout=FUNCTION_WRITE_TIMEOUT,
         )
         if resp.status_code == 200:
             return resp.json()

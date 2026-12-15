@@ -67,6 +67,8 @@ jobs:
   integration-tests:
     needs: unit-tests
     runs-on: ubuntu-latest
+    env:
+      PODMAN_COMPOSE_PROVIDER: podman-compose
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v5
@@ -81,10 +83,12 @@ jobs:
             echo "Building $dir for testing..."
             uv run python "$plugin" --skip-tests
           done
+      - name: Install podman-compose
+        run: sudo apt-get update && sudo apt-get install -y podman-compose
       - name: Pre-pull Open WebUI image
-        run: docker pull ghcr.io/open-webui/open-webui:main
+        run: podman pull ghcr.io/open-webui/open-webui:main
       - name: Run integration tests
         run: uv run pytest -m integration -x
       - name: Cleanup
         if: always()
-        run: docker compose -f tests/docker-compose.yml down -v
+        run: podman compose -f tests/compose.yml down -v

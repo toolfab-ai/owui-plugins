@@ -7,14 +7,14 @@ from dotenv import load_dotenv
 from tests.owui_client import OwuiClient
 
 from .ai_provider_setup import setup_ai_provider
-from .docker_setup import run_docker_compose
+from .container_setup import run_compose
 from .plugin_setup import setup_plugins
 from .user_setup import setup_users
 
 logger = logging.getLogger("bootstrap")
 
 ROOT = Path(__file__).resolve().parent.parent.parent
-COMPOSE_FILE = ROOT / "tests" / "docker-compose.yml"
+COMPOSE_FILE = ROOT / "tests" / "compose.yml"
 PLUGINS_DIR = ROOT / "plugins"
 DEFAULT_PORT = "3000"
 
@@ -24,8 +24,8 @@ async def bootstrap():
     port = os.environ.get("OWUI_PORT", DEFAULT_PORT)
     url = f"http://localhost:{port}"
 
-    # 1. Launch Docker
-    run_docker_compose(COMPOSE_FILE, port)
+    # 1. Launch Podman
+    run_compose(COMPOSE_FILE, port)
 
     client = OwuiClient(url)
     try:
@@ -57,7 +57,7 @@ async def bootstrap():
   Plugins:  {", ".join(installed)}
 
   Container is RUNNING. Shut down manually with:
-  docker compose -f tests/docker-compose.yml down -v
+  podman compose -f tests/compose.yml down -v
 ============================================================
 """
         )
