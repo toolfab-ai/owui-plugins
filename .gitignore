@@ -22,8 +22,12 @@ tests/.owui-cache/
 
 # AI configs
 .opencode
+opencode.jsonc
 .claude
 .codemie
+
+# Open WebUI model cache for integration tests (see tests/docker-compose.yml)
+tests/.owui-cache/
 
 
 
