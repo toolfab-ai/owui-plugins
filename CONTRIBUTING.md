@@ -8,7 +8,7 @@ uv sync --dev
 uv run pre-commit install --hook-type pre-push
 ```
 
-Install `docker` to run integration tests.
+Install `podman` and `podman-compose` to run integration tests.
 
 ## Workspace Overview
 This project is a `uv` workspace monorepo. Each plugin is located in `plugins/*/` and managed as an individual package.
@@ -34,8 +34,8 @@ uv run ruff check plugins/
 uv run ruff format plugins/
 
 # Run tests
-uv run pytest -m unit         # Fast (no Docker)
-uv run pytest -m integration  # Full (requires Docker)
+uv run pytest -m unit         # Fast (no Podman)
+uv run pytest -m integration  # Full (requires Podman)
 
 # Manual UI testing environment
 uv run python -m scripts.bootstrap_test_env

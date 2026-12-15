@@ -3,11 +3,6 @@ from typing import Any
 
 import pytest
 
-pytest.skip(
-    "Skipping integration tests for Memory Islands plugin: environment not configured",
-    allow_module_level=True,
-)
-
 # Integration tests for Memory Islands filter plugin.
 PLUGIN_DIR = Path(__file__).resolve().parent.parent
 FUNCTION_ID = "memory_islands"
