@@ -63,7 +63,7 @@ uv run pytest plugins/my-plugin/tests/
 Integration tests verify that the plugin can be uploaded to Open WebUI, and that its valves and specifications are correctly registered.
 
 ### 1. Requirements
-Integration tests require **Docker** to be running. The test runner automatically handles starting the container via `docker-compose`.
+Integration tests require **Podman** (with `podman-compose`) to be available. The test runner automatically handles starting the container via `podman compose`.
 
 ### 2. Marking
 Every integration test class or method **must** be marked with `@pytest.mark.integration`.
@@ -132,7 +132,7 @@ uv run python -m scripts.bootstrap_test_env
 
 ### 3. Teardown
 ```bash
-docker compose -f tests/docker-compose.yml down -v
+podman compose -f tests/compose.yml down -v
 ```
 
 ---
