@@ -21,6 +21,12 @@ def plugin_source() -> str:
 @pytest.mark.integration
 class TestExportChatAction:
     async def test_upload_action(self, owui_client, plugin_source):
+        # Remove any function left by a previous run or the bootstrap, so the test starts clean
+        try:
+            await owui_client.delete_function(ACTION_ID)
+        except RuntimeError:
+            pass
+
         action = await owui_client.create_function(
             function_id=ACTION_ID,
             name=ACTION_NAME,

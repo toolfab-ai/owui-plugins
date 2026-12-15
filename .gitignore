@@ -15,6 +15,9 @@ plugins/*/plugin.py
 *.local.*
 *.local/
 
+# Open WebUI model cache for integration tests (see tests/compose.yml)
+tests/.owui-cache/
+
 !*.example
 
 # AI configs

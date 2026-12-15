@@ -29,7 +29,7 @@ plugins/<plugin-name>/
 │   └── main.py                         # MANDATORY: Entry point (inherits from all feature mixins)
 └── tests/
     ├── test_<feature>.py     # Unit test suite (pure logic)
-    └── test_integration.py   # Integration test suite (container-gated)
+    └── test_<plugin>_integration.py   # Integration test suite (container-gated); name must be unique across plugins
 
 For detailed information on writing and running tests, see the [Plugin QA Guide](plugin_qa.md).
 ```
