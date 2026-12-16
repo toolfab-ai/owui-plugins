@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:fc55bc1ad622d7dc0636c4ae8e5b3207164eb1f371458107217ebc3964fdd151",
+  "claims": [
+    {
+      "id": "claim_15400c641b3548b8a52094af9b2b4cbb",
+      "statement": "Open WebUI plugins configure settings using Valves models.",
+      "evidence": [
+        {
+          "resource": "repo://docs/plugin_development.md#L1-L50",
+          "version": "repo-lines-v1:sha256:b45a7852269286681c61e0734bacea7b9bdacaa4549f1e48f9ab098a55d11a08:eyJzZWxlY3RlZExpbmVDb3VudCI6NTAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRlMDMzODk0OGZiYWQyY2UzZmM4MWJmMWM5ZDRkMjVhNjY1NDQ2MjQ1ZDRiYmNhOTY3NWNlM2JmMGU0NmFlNWYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImVmZGFlNzJjOWM3MzIzZDIzNmNjMTE3Y2U1MmY3OTliOTY5MzRjODU4M2NhNDc3YzEwYTUzMzg2YzNmYWI1NDMifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-16T11:59:51.378Z"
+  }
+}

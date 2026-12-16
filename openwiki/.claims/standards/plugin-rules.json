@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:bc937d430c2b5be66f5d5dcc684f0ce3b89bc8e5ebbc60c7e27c81d0435c9371",
+  "claims": [
+    {
+      "id": "claim_4ee53a0de3ac4a299c6e89daa90def90",
+      "statement": "Plugins must follow the standardized README template in docs/plugin_readme_template.md.",
+      "evidence": [
+        {
+          "resource": "repo://docs/plugin_readme_template.md#L1-L40",
+          "version": "repo-lines-v1:sha256:0ba4e86e914dc6bae0dfdd8030db7d0acbc26d47ff3512e5cb76e7e6c049a4fe:eyJzZWxlY3RlZExpbmVDb3VudCI6NDAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNiYzMzNGQyMDAzZDAzYTMxYmRiNDFjYmUwMGM1Y2NkNWI2MzRlNDZmYmQ2OTg5MmIyMmVjZmU2ODVjMzlhM2IiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIyYWQ5YjA0MGY1YTBjOTg1ZWNhMjY3MjdjOGY4YjU2ZmFhMThjNjQ4ZjdiYmY1OTU3N2Y5YjYyNTZkN2Y2ODgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-16T11:59:51.378Z"
+  }
+}
