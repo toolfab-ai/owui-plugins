@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:0f3f1df4e6c991cdde10063b5979d16f731366d659131d9bbdf61e01951a484b",
+  "claims": [
+    {
+      "id": "claim_f94cfcaa28904bee98e5b738f0b44156",
+      "statement": "The owui-plugins repository hosts custom plugins and tools for Open WebUI.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L1-L7",
+          "version": "repo-lines-v1:sha256:00fd2db78d2c673f9b4cfafb8cebe8a1775876c031f5da46ffb9b16a8b744aae:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOWYxMGE3MTBhYTM2ODg3M2ZkNjNjNzJjMDMwMGFlZWJjZjZlYTgyOGNlYTRhMzgxNTMxYjJhNjA0MjczNDBmMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODMzMTM0OWQ2MDdlMzRkNWQwZjg5ZjAzMzRjN2NmNjJiZTU5NWY0ZjQ1ZTUzODEzYWEyY2UxNjRiZDdhZDc3ZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-16T11:59:51.378Z"
+  }
+}

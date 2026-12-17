@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "pages": {
+    "/openwiki/architecture/plugin-system.md": {
+      "pageVersion": "sha256:fc55bc1ad622d7dc0636c4ae8e5b3207164eb1f371458107217ebc3964fdd151",
+      "completedBy": "opencode",
+      "completedRunId": "8a30c461-b5ae-4e28-8a7d-c6d06ef3a3a9",
+      "gitHead": "30281c97d342791de0c1b8f0f143457e6832b6f1",
+      "sourceFingerprint": "sha256:bc806e3d7429f748e7e486e45c6920a531529936c72683c668c95fee99a16ed7"
+    },
+    "/openwiki/quickstart.md": {
+      "pageVersion": "sha256:0f3f1df4e6c991cdde10063b5979d16f731366d659131d9bbdf61e01951a484b",
+      "completedBy": "opencode",
+      "completedRunId": "8a30c461-b5ae-4e28-8a7d-c6d06ef3a3a9",
+      "gitHead": "30281c97d342791de0c1b8f0f143457e6832b6f1",
+      "sourceFingerprint": "sha256:bc806e3d7429f748e7e486e45c6920a531529936c72683c668c95fee99a16ed7"
+    },
+    "/openwiki/standards/plugin-rules.md": {
+      "pageVersion": "sha256:bc937d430c2b5be66f5d5dcc684f0ce3b89bc8e5ebbc60c7e27c81d0435c9371",
+      "completedBy": "opencode",
+      "completedRunId": "8a30c461-b5ae-4e28-8a7d-c6d06ef3a3a9",
+      "gitHead": "30281c97d342791de0c1b8f0f143457e6832b6f1",
+      "sourceFingerprint": "sha256:bc806e3d7429f748e7e486e45c6920a531529936c72683c668c95fee99a16ed7"
+    }
+  }
+}
